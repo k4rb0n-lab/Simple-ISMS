@@ -239,6 +239,7 @@ Assetverantwortlicher	Pflege des Assetinventars
 Massnahmenverantwortlicher	Umsetzung von Sicherheitsmassnahmen
 Auditor	Unabhängige Überprüfung
 Mitarbeitende	Meldung von Sicherheitsvorfällen und Einhaltung der Sicherheitsvorgaben
+
 6. Zusammenfassung
 Die Anwendung Simple-ISMS bildet die wesentlichen Themenbereiche für den Betrieb eines Informationssicherheitsmanagementsystems ab.
 
