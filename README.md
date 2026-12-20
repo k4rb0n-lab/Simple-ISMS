@@ -242,12 +242,3 @@ Mitarbeitende	Meldung von Sicherheitsvorfällen und Einhaltung der Sicherheitsvo
 6. Zusammenfassung
 Die Anwendung Simple-ISMS bildet die wesentlichen Themenbereiche für den Betrieb eines Informationssicherheitsmanagementsystems ab.
 
-Der empfohlene Kernprozess lautet:
-
-Organisation definieren → Assets erfassen → Risiken bewerten → Massnahmen umsetzen → Betrieb überwachen → Audits durchführen → Managementbewertung erstellen → ISMS verbessern.
-
-Die Beschreibung basiert auf der Analyse der vorhandenen Anwendungsstruktur. Die einzelnen Bedienhandlungen und Speicherfunktionen sollten vor der verbindlichen Einführung zusätzlich praktisch getestet werden.
-
-Empfehlung: Aus dieser Prozessbeschreibung lässt sich eine verbindliche ISMS-Verfahrensanweisung erstellen, die für jeden Prozessschritt den Verantwortlichen, die Eingaben in Simple-ISMS, die erforderlichen Nachweise und die Freigaben festlegt.
-
-
