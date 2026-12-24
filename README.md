@@ -1,7 +1,7 @@
 # Simple-ISMS
 Simple Information Security Management System
 
-1. Ziel und Zweck
+## 1. Ziel und Zweck
 Simple-ISMS unterstützt die Organisation bei der Erfassung, Bewertung, Überwachung und Dokumentation informationssicherheitsrelevanter Themen.
 
 Der Prozess soll sicherstellen, dass:
@@ -13,41 +13,40 @@ Sicherheitsvorfälle und Nichtkonformitäten nachvollziehbar bearbeitet werden.
 Audits und Managementbewertungen durchgeführt werden.
 Sicherheitsziele und Verbesserungsmassnahmen verfolgt werden.
 
-2. Übersicht des Nutzungsprozesses
+## 2. Übersicht des Nutzungsprozesses
 
 Phase	Prozessschritt	Bereich in Simple-ISMS
-1	Anwendung einrichten	Einstellungen
 
-2	Organisation und Umfeld erfassen	Management
+1.	Anwendung einrichten -	Einstellungen
 
-3	Informationswerte inventarisieren	Assets
+2.	Organisation und Umfeld erfassen -	Management
 
-4	Risiken identifizieren und bewerten	Risikomanagement
+3.	Informationswerte - inventarisieren	Assets
 
-5	Sicherheitsmassnahmen festlegen	Massnahmen
+4.	Risiken identifizieren und bewerten -	Risikomanagement
 
-6	Lieferanten verwalten	Lieferanten
+5.	Sicherheitsmassnahmen festlegen -	Massnahmen
 
-7	Sicherheitsvorfälle bearbeiten	Sicherheitsvorfälle
+6.	Lieferanten verwalten -	Lieferanten
 
-8	Nichtkonformitäten bearbeiten	Nichtkonformitäten
+7.	Sicherheitsvorfälle bearbeiten -	Sicherheitsvorfälle
 
-9	Mitarbeitende sensibilisieren	Schulungen & Awareness
+8.	Nichtkonformitäten bearbeiten -	Nichtkonformitäten
 
-10	Wirksamkeit überprüfen	Audits
+9.	Mitarbeitende sensibilisieren -	Schulungen & Awareness
 
-11	Managementbewertung durchführen	Managementbewertung
+10.	Wirksamkeit überprüfen -	Audits
 
-12	Dokumentation und Datensicherung	
+11.	Managementbewertung durchführen -	Managementbewertung
 
-
-Dokumentenlenkung / Einstellungen
+12.	Dokumentation und Datensicherung - Dokumentenlenkung / Einstellungen
 
 
 Die Reihenfolge ist eine empfohlene Vorgehensweise und nicht zwingend eine technisch vorgegebene Abfolge.
 
-3. Detaillierter Nutzungsprozess
-Phase 1: Anwendung einrichten
+## 3. Detaillierter Nutzungsprozess
+
+#### Phase 1: Anwendung einrichten
 Verantwortlich: ISMS-Verantwortlicher
 
 Die Datei isms.html in einem unterstützten Webbrowser öffnen.
@@ -59,7 +58,7 @@ Wichtig: Die Anwendung zeigt einen Status zur Speicherung im Browser an. Die sic
 
 Ergebnis: Die Anwendung ist für die Erfassung der ISMS-Daten vorbereitet.
 
-Phase 2: Organisation und ISMS-Kontext erfassen
+#### Phase 2: Organisation und ISMS-Kontext erfassen
 Verantwortlich: ISMS-Verantwortlicher / Geschäftsleitung
 
 Die folgenden Bereiche werden verwendet:
@@ -77,7 +76,7 @@ Sicherheitsziele definieren.
 Relevante Beschäftigte erfassen.
 Ergebnis: Die organisatorischen Grundlagen für das ISMS sind dokumentiert.
 
-Phase 3: Assetmanagement
+#### Phase 3: Assetmanagement
 Verantwortlich: IT / Assetverantwortliche
 
 Menü: Risiko & Assets → Assets
@@ -98,7 +97,7 @@ Informationsbestände
 IT-Dienstleistungen
 Ergebnis: Ein aktuelles Assetinventar bildet die Grundlage für die Risikoanalyse.
 
-Phase 4: Risikomanagement
+#### Phase 4: Risikomanagement
 Verantwortlich: ISMS-Verantwortlicher / Risikoeigentümer
 
 Menü: Risiko & Assets → Risikomanagement
@@ -113,7 +112,7 @@ Geeignete Massnahmen zur Risikobehandlung festlegen.
 Risiken regelmässig überprüfen.
 Ergebnis: Die identifizierten Risiken sind dokumentiert und können systematisch behandelt werden.
 
-Phase 5: Sicherheitsmassnahmen verwalten
+#### Phase 5: Sicherheitsmassnahmen verwalten
 Verantwortlich: ISMS-Verantwortlicher / Massnahmenverantwortliche
 
 Menü: Risiko & Assets → Massnahmen
@@ -127,7 +126,7 @@ Den Umsetzungsfortschritt dokumentieren.
 Die Wirksamkeit der umgesetzten Massnahmen überprüfen.
 Ergebnis: Sicherheitsmassnahmen werden nachvollziehbar gesteuert.
 
-Phase 6: Lieferantenmanagement
+#### Phase 6: Lieferantenmanagement
 Verantwortlich: Einkauf / IT / ISMS-Verantwortlicher
 
 Menüs:
@@ -143,7 +142,7 @@ Festgestellte Risiken und Verbesserungsbedarfe dokumentieren.
 Bewertungen bei wesentlichen Änderungen aktualisieren.
 Ergebnis: Informationssicherheitsrisiken durch externe Dienstleister werden berücksichtigt.
 
-Phase 7: Sicherheitsvorfälle bearbeiten
+#### Phase 7: Sicherheitsvorfälle bearbeiten
 Verantwortlich: IT-Sicherheit / ISMS-Verantwortlicher
 
 Menü: Betrieb → Sicherheitsvorfälle
@@ -158,7 +157,7 @@ Die Bearbeitung und Behebung dokumentieren.
 Erkenntnisse für die Verbesserung des ISMS ableiten.
 Ergebnis: Sicherheitsvorfälle sind nachvollziehbar dokumentiert und ausgewertet.
 
-Phase 8: Nichtkonformitäten bearbeiten
+#### Phase 8: Nichtkonformitäten bearbeiten
 Verantwortlich: ISMS-Verantwortlicher
 
 Menü: Betrieb → Nichtkonformitäten
@@ -173,7 +172,7 @@ Die Umsetzung überwachen.
 Die Wirksamkeit überprüfen.
 Ergebnis: Abweichungen werden systematisch bearbeitet.
 
-Phase 9: Schulungen und Awareness
+#### Phase 9: Schulungen und Awareness
 Verantwortlich: ISMS-Verantwortlicher / Personalverantwortliche
 
 Menü: Betrieb → Schulungen & Awareness
@@ -187,7 +186,7 @@ Teilnahmen und Ergebnisse erfassen, soweit vorgesehen.
 Weitere Schulungsmassnahmen ableiten.
 Ergebnis: Sensibilisierungsmassnahmen werden nachvollziehbar dokumentiert.
 
-Phase 10: Interne Audits
+#### Phase 10: Interne Audits
 Verantwortlich: Interner Auditor / ISMS-Verantwortlicher
 
 Menü: Betrieb → Audits
@@ -202,7 +201,7 @@ Abweichungen als Nichtkonformitäten bearbeiten.
 Verbesserungsmassnahmen verfolgen.
 Ergebnis: Die Wirksamkeit und Konformität des ISMS werden überprüft.
 
-Phase 11: Managementbewertung
+#### Phase 11: Managementbewertung
 Verantwortlich: Geschäftsleitung / ISMS-Verantwortlicher
 
 Menü: Management → Managementbewertung
@@ -218,7 +217,7 @@ Verbesserungsmöglichkeiten identifizieren.
 Entscheidungen und Massnahmen dokumentieren.
 Ergebnis: Die Geschäftsleitung erhält eine Grundlage zur Bewertung und Weiterentwicklung des ISMS.
 
-Phase 12: Dokumentenlenkung und Datensicherung
+#### Phase 12: Dokumentenlenkung und Datensicherung
 Verantwortlich: ISMS-Verantwortlicher
 
 Menüs:
@@ -234,7 +233,7 @@ Den Speicherstatus der Anwendung kontrollieren.
 Datensicherungen durchführen und deren Wiederherstellbarkeit prüfen.
 Ergebnis: Die ISMS-Dokumentation und die erfassten Informationen bleiben verfügbar und nachvollziehbar.
 
-4. Empfohlene regelmässige Nutzung
+## 4. Empfohlene regelmässige Nutzung
 Häufigkeit	Tätigkeit	Verantwortlich
 Bei Bedarf	Sicherheitsvorfälle erfassen	IT-Sicherheit
 Bei Änderungen	Assetinventar aktualisieren	Assetverantwortliche
@@ -246,7 +245,7 @@ Jährlich	Managementbewertung durchführen	Geschäftsleitung
 Regelmässig	Datensicherung kontrollieren	ISMS-Verantwortlicher
 Hinweis: Diese Intervalle sind Empfehlungen für den organisatorischen Betrieb. Sie sind keine nachgewiesenen Pflichtintervalle der Anwendung.
 
-5. Verantwortlichkeiten
+## 5. Verantwortlichkeiten
 Für einen geregelten Betrieb empfehle ich folgende Rollen:
 
 Rolle	Hauptverantwortung
@@ -258,6 +257,6 @@ Massnahmenverantwortlicher	Umsetzung von Sicherheitsmassnahmen
 Auditor	Unabhängige Überprüfung
 Mitarbeitende	Meldung von Sicherheitsvorfällen und Einhaltung der Sicherheitsvorgaben
 
-6. Zusammenfassung
+## 6. Zusammenfassung
 Die Anwendung Simple-ISMS bildet die wesentlichen Themenbereiche für den Betrieb eines Informationssicherheitsmanagementsystems ab.
 
