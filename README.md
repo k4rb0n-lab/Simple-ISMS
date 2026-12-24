@@ -12,20 +12,38 @@ Sicherheitsmassnahmen dokumentiert und überwacht werden.
 Sicherheitsvorfälle und Nichtkonformitäten nachvollziehbar bearbeitet werden.
 Audits und Managementbewertungen durchgeführt werden.
 Sicherheitsziele und Verbesserungsmassnahmen verfolgt werden.
+
 2. Übersicht des Nutzungsprozesses
+
 Phase	Prozessschritt	Bereich in Simple-ISMS
 1	Anwendung einrichten	Einstellungen
+
 2	Organisation und Umfeld erfassen	Management
+
 3	Informationswerte inventarisieren	Assets
+
 4	Risiken identifizieren und bewerten	Risikomanagement
+
 5	Sicherheitsmassnahmen festlegen	Massnahmen
+
 6	Lieferanten verwalten	Lieferanten
+
 7	Sicherheitsvorfälle bearbeiten	Sicherheitsvorfälle
+
 8	Nichtkonformitäten bearbeiten	Nichtkonformitäten
+
 9	Mitarbeitende sensibilisieren	Schulungen & Awareness
+
 10	Wirksamkeit überprüfen	Audits
+
 11	Managementbewertung durchführen	Managementbewertung
-12	Dokumentation und Datensicherung	Dokumentenlenkung / Einstellungen
+
+12	Dokumentation und Datensicherung	
+
+
+Dokumentenlenkung / Einstellungen
+
+
 Die Reihenfolge ist eine empfohlene Vorgehensweise und nicht zwingend eine technisch vorgegebene Abfolge.
 
 3. Detaillierter Nutzungsprozess
