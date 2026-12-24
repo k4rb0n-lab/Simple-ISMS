@@ -1,0 +1,31 @@
+{
+  "app": "ISMS",
+  "modul": "Interessierte Parteien",
+  "schema": 1,
+  "daten": [
+    {
+      "id": 1,
+      "nr": "IP-001",
+      "name": "BACS",
+      "group": "Behörden/Aufsicht",
+      "type": "Extern",
+      "influence": "Mittel",
+      "reqs": "",
+      "legal": "Gesetzlich",
+      "source": "",
+      "inIsms": "Teilweise",
+      "handling": "",
+      "mp": "Ja",
+      "mpDesc": "",
+      "mpH": 1,
+      "assets": [
+        1
+      ],
+      "owner": "",
+      "reviewed": "",
+      "nextReview": "",
+      "status": "Aktiv",
+      "meas": []
+    }
+  ]
+}

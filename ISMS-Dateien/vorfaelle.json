@@ -1,0 +1,39 @@
+{
+  "app": "ISMS",
+  "modul": "Sicherheitsvorfälle",
+  "schema": 1,
+  "daten": [
+    {
+      "id": 1,
+      "title": "Datenabzug",
+      "det": "2026-12-23T23:17",
+      "cat": "Phishing / Social Engineering",
+      "assets": [
+        1
+      ],
+      "sev": "Mittel",
+      "status": "Gemeldet",
+      "closedAt": "",
+      "reporter": "Ich",
+      "owner": "ich",
+      "desc": "test",
+      "actions": "datenleck gestopft",
+      "pd": "Nein",
+      "dsgvoAt": "",
+      "nis2": "Nein",
+      "nisEarly": "",
+      "nisNotif": "",
+      "nisFinal": "",
+      "cause": "",
+      "lessons": "",
+      "meas": [
+        2
+      ],
+      "closedMan": "",
+      "asset": 1,
+      "mpDone": [
+        1
+      ]
+    }
+  ]
+}

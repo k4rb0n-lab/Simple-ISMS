@@ -1,0 +1,49 @@
+{
+  "app": "ISMS",
+  "modul": "Assets",
+  "schema": 1,
+  "daten": [
+    {
+      "id": 1,
+      "name": "testdaten",
+      "typ": "Daten",
+      "owner": "Ich",
+      "vt": "Mittel",
+      "in": "Mittel",
+      "vf": "Mittel",
+      "loc": "",
+      "note": "",
+      "links": [
+        2,
+        3
+      ],
+      "plinks": []
+    },
+    {
+      "id": 2,
+      "name": "Testserver",
+      "typ": "Hardware",
+      "owner": "",
+      "vt": "Mittel",
+      "in": "Mittel",
+      "vf": "Mittel",
+      "loc": "",
+      "note": "",
+      "links": [],
+      "plinks": []
+    },
+    {
+      "id": 3,
+      "name": "TestCloud",
+      "typ": "Dienst",
+      "owner": "",
+      "vt": "Mittel",
+      "in": "Mittel",
+      "vf": "Mittel",
+      "loc": "",
+      "note": "",
+      "links": [],
+      "plinks": []
+    }
+  ]
+}

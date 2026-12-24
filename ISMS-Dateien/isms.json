@@ -1,0 +1,29 @@
+{
+  "app": "ISMS – Informationssicherheits-Managementsystem",
+  "appVersion": "2026.12",
+  "schema": 1,
+  "gespeichert": "2026-12-24T07:51:28.860Z",
+  "organisation": "Testfirma",
+  "ordner": "ISMS-Dateien",
+  "pfad": "",
+  "letzteArchivierung": "2026-12-24",
+  "dateien": {
+    "assets.json": "Assets",
+    "risiken.json": "Risikomanagement",
+    "massnahmen.json": "Maßnahmen",
+    "partner.json": "Lieferanten",
+    "lieferantenbewertung.json": "Lieferantenbewertung",
+    "parteien.json": "Interessierte Parteien",
+    "vorfaelle.json": "Sicherheitsvorfälle",
+    "nichtkonformitaeten.json": "Nichtkonformitäten",
+    "schulungen.json": "Schulungen & Awareness",
+    "audits.json": "Audits",
+    "kontext.json": "Kontext: Themen",
+    "managementbewertung.json": "Managementbewertung",
+    "dokumente.json": "Dokumentenlenkung",
+    "ziele.json": "Sicherheitsziele",
+    "beschaeftigte.json": "Beschäftigte",
+    "einstellungen.json": "Einstellungen"
+  },
+  "hinweis": "Diese Dateien werden von der ISMS-Anwendung verwaltet. Bitte nicht manuell bearbeiten, während die Anwendung geöffnet ist."
+}

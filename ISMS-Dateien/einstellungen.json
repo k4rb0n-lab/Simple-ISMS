@@ -1,0 +1,15 @@
+{
+  "app": "ISMS",
+  "modul": "Einstellungen",
+  "schema": 1,
+  "daten": {
+    "useSB": true,
+    "arcOn": true,
+    "arcKeep": 30,
+    "orgName": "Testfirma",
+    "orgIsb": "Ich, Jörg",
+    "orgMail": "teest@d.de",
+    "fsPath": "",
+    "fsPathDir": ""
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "app": "ISMS",
+  "modul": "Risikomanagement",
+  "schema": 1,
+  "daten": [
+    {
+      "id": 1,
+      "title": "Testrisiko",
+      "assets": [
+        2
+      ],
+      "p": 3,
+      "i": 3,
+      "measure": "Backup-Test",
+      "owner": "",
+      "status": "Offen",
+      "rp": "",
+      "ri": "",
+      "asset": 2,
+      "mid": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "app": "ISMS",
+  "modul": "Maßnahmen",
+  "schema": 1,
+  "daten": [
+    {
+      "id": 1,
+      "title": "Backup-Test",
+      "risk": 1,
+      "owner": "",
+      "prio": "Mittel",
+      "due": "",
+      "status": "Geplant",
+      "progress": 0,
+      "note": "Aus der Risikobewertung übernommen"
+    },
+    {
+      "id": 2,
+      "title": "Meldepflicht: BACS",
+      "risk": 0,
+      "owner": "ich",
+      "prio": "Hoch",
+      "due": "2026-12-24",
+      "status": "Geplant",
+      "progress": 0,
+      "note": "Automatisch erzeugt aus Sicherheitsvorfall VF-1: Meldepflicht gegenüber der interessierten Partei IP-001 BACS. Frist und Meldeweg gemäß der Beschreibung der Meldepflicht prüfen.",
+      "dueAt": "2026-12-23T23:17:00.000Z",
+      "auto": {
+        "kind": "mp",
+        "inc": 1,
+        "party": 1,
+        "calc": {
+          "at": "2026-12-23T23:17:00.000Z",
+          "d": "2026-12-24"
+        },
+        "sig": "[\"Meldepflicht: BACS\",\"ich\",\"Hoch\",\"2026-12-24\",\"Geplant\",0,\"Automatisch erzeugt aus Sicherheitsvorfall VF-1: Meldepflicht gegenüber der interessierten Partei IP-001 BACS. Frist und Meldeweg gemäß der Beschreibung der Meldepflicht prüfen.\",0]"
+      }
+    }
+  ]
+}
