@@ -1,19 +1,56 @@
-# Simple-ISMS
-Simple Information Security Management System
+# Simple-ISMS - Simple Information Security Management System
 
-## 1. Ziel und Zweck
-Simple-ISMS unterstützt die Organisation bei der Erfassung, Bewertung, Überwachung und Dokumentation informationssicherheitsrelevanter Themen.
+## Willkommen bei Simple-ISMS
 
-Der Prozess soll sicherstellen, dass:
+Simple-ISMS wurde entwickelt, um Unternehmen bei der Einführung, dem Aufbau und der Weiterentwicklung der Informationssicherheit zu unterstützen. Die Anwendung bietet eine Grundlage, um wichtige Themen der Informationssicherheit systematisch zu erfassen, zu dokumentieren und zu verwalten.
 
-Informationswerte systematisch erfasst werden.
-Informationssicherheitsrisiken bewertet und behandelt werden.
-Sicherheitsmassnahmen dokumentiert und überwacht werden.
-Sicherheitsvorfälle und Nichtkonformitäten nachvollziehbar bearbeitet werden.
-Audits und Managementbewertungen durchgeführt werden.
-Sicherheitsziele und Verbesserungsmassnahmen verfolgt werden.
+Ziel ist es, insbesondere kleinen und mittleren Unternehmen einen einfachen und praxisorientierten Einstieg in das Informationssicherheitsmanagement zu ermöglichen.
 
-## 2. Übersicht des Nutzungsprozesses
+Simple-ISMS versteht sich als unterstützendes Werkzeug und erhebt keinen Anspruch auf Vollständigkeit. Die Anwendung ersetzt weder eine umfassende Sicherheitsanalyse noch eine individuelle Beratung oder die eigenverantwortliche Umsetzung geeigneter Sicherheitsmassnahmen. Die Verantwortung für die Informationssicherheit verbleibt beim jeweiligen Unternehmen.
+
+## 1. Wichtiger Hinweis und Haftungsausschluss
+
+Simple-ISMS ist eine mittels sogenanntem «Vibe Coding» entwickelte Webapplikation. Bei dieser Entwicklungsmethode wurde künstliche Intelligenz (KI) zur Unterstützung der Programmierung und Umsetzung der Anwendung eingesetzt.
+
+Während des Entwicklungsprozesses wurde nach bestem Wissen und Gewissen versucht, geeignete Sicherheitsmassnahmen umzusetzen sowie Funktionsprüfungen und Sicherheitsüberprüfungen durchzuführen. Dennoch kann nicht ausgeschlossen werden, dass die Anwendung Programmierfehler, Sicherheitslücken, technische Schwachstellen oder andere Mängel enthält.
+
+Die Anwendung wird ohne jegliche Gewährleistung hinsichtlich ihrer Funktionalität, Sicherheit, Verfügbarkeit, Zuverlässigkeit, Richtigkeit oder Vollständigkeit bereitgestellt.
+
+Die Nutzung von Simple-ISMS erfolgt ausschliesslich auf eigenes Risiko und in eigener Verantwortung.
+
+##### Haftungsausschluss:
+
+Soweit gesetzlich zulässig, wird jegliche Haftung für direkte oder indirekte Schäden ausgeschlossen, die durch die Nutzung, Nichtverfügbarkeit oder Fehlfunktion der Anwendung entstehen.
+
+Dies umfasst insbesondere:
+
+Verlust, Beschädigung oder unbeabsichtigte Veränderung von Daten
+Sicherheitsvorfälle und unbefugten Zugriff auf Informationen
+Betriebsunterbrechungen und technische Störungen
+Finanzielle Schäden und Folgeschäden
+Fehlerhafte oder unvollständige Informationen und Auswertungen
+Schäden durch Programmierfehler oder Sicherheitslücken
+
+Es wird ausdrücklich darauf hingewiesen, dass Simple-ISMS lediglich als unterstützendes Werkzeug zur Einführung und Verwaltung der Informationssicherheit dient und keinen Anspruch auf Vollständigkeit erhebt.
+
+Die Nutzer sind selbst dafür verantwortlich, die Eignung der Anwendung für ihren Einsatzzweck zu prüfen, angemessene Sicherheitsmassnahmen zu treffen und regelmässige Datensicherungen durchzuführen.
+
+##### Mit der Nutzung von Simple-ISMS werden diese Hinweise zur Kenntnis genommen. Gesetzlich zwingende Haftungsbestimmungen bleiben vorbehalten.
+
+
+## 2. Installation und Nutzung
+
+Simple-ISMS wurde als Onepage-HTML Seite entwickelt und nutzt als Datengrundlage .json Dateien im Backend.
+Aufgrund des Aufbaus ist eine Mehrbenutzer Nutzung nicht Möglich. Eine Abwechselnde Nutzung ist aber Möglich.
+
+Die Installation der Applikation ist sehr einfach:
+1. Dateien Downloaden ("isms.html" und Ordner "ISMS-Dateien")
+2. Kopieren der Dateien an entsprechend beliebigen Ort. Die HTML Datei und der Ordner müssen nicht am selber Ort abgelegt werden da in den Einstellungen der Dateiordner zugewiesen werden kann.
+3. Öffnen der "isms.html" Datei am besten über den Browser "Google Chrome", da hier die Ordnerauswahl möglich ist.
+
+
+
+## 3. Übersicht des Nutzungsprozesses
 
 Phase	Prozessschritt	Bereich in Simple-ISMS
 
@@ -44,7 +81,7 @@ Phase	Prozessschritt	Bereich in Simple-ISMS
 
 Die Reihenfolge ist eine empfohlene Vorgehensweise und nicht zwingend eine technisch vorgegebene Abfolge.
 
-## 3. Detaillierter Nutzungsprozess
+## 4. Detaillierter Nutzungsprozess
 
 #### Phase 1: Anwendung einrichten
 Verantwortlich: ISMS-Verantwortlicher
@@ -233,7 +270,7 @@ Den Speicherstatus der Anwendung kontrollieren.
 Datensicherungen durchführen und deren Wiederherstellbarkeit prüfen.
 Ergebnis: Die ISMS-Dokumentation und die erfassten Informationen bleiben verfügbar und nachvollziehbar.
 
-## 4. Empfohlene regelmässige Nutzung
+## 5. Empfohlene regelmässige Nutzung
 Häufigkeit	Tätigkeit	Verantwortlich
 Bei Bedarf	Sicherheitsvorfälle erfassen	IT-Sicherheit
 Bei Änderungen	Assetinventar aktualisieren	Assetverantwortliche
@@ -245,7 +282,7 @@ Jährlich	Managementbewertung durchführen	Geschäftsleitung
 Regelmässig	Datensicherung kontrollieren	ISMS-Verantwortlicher
 Hinweis: Diese Intervalle sind Empfehlungen für den organisatorischen Betrieb. Sie sind keine nachgewiesenen Pflichtintervalle der Anwendung.
 
-## 5. Verantwortlichkeiten
+## 6. Verantwortlichkeiten
 Für einen geregelten Betrieb empfehle ich folgende Rollen:
 
 Rolle	Hauptverantwortung
@@ -256,7 +293,4 @@ Assetverantwortlicher	Pflege des Assetinventars
 Massnahmenverantwortlicher	Umsetzung von Sicherheitsmassnahmen
 Auditor	Unabhängige Überprüfung
 Mitarbeitende	Meldung von Sicherheitsvorfällen und Einhaltung der Sicherheitsvorgaben
-
-## 6. Zusammenfassung
-Die Anwendung Simple-ISMS bildet die wesentlichen Themenbereiche für den Betrieb eines Informationssicherheitsmanagementsystems ab.
 
