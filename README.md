@@ -18,7 +18,7 @@ Die Anwendung wird ohne jegliche Gewährleistung hinsichtlich ihrer Funktionalit
 
 Die Nutzung von Simple-ISMS erfolgt ausschliesslich auf eigenes Risiko und in eigener Verantwortung.
 
-##### Haftungsausschluss:
+#### Haftungsausschluss:
 
 Soweit gesetzlich zulässig, wird jegliche Haftung für direkte oder indirekte Schäden ausgeschlossen, die durch die Nutzung, Nichtverfügbarkeit oder Fehlfunktion der Anwendung entstehen.
 
@@ -35,13 +35,13 @@ Es wird ausdrücklich darauf hingewiesen, dass Simple-ISMS lediglich als unterst
 
 Die Nutzer sind selbst dafür verantwortlich, die Eignung der Anwendung für ihren Einsatzzweck zu prüfen, angemessene Sicherheitsmassnahmen zu treffen und regelmässige Datensicherungen durchzuführen.
 
-##### Mit der Nutzung von Simple-ISMS werden diese Hinweise zur Kenntnis genommen. Gesetzlich zwingende Haftungsbestimmungen bleiben vorbehalten.
+#### Mit der Nutzung von Simple-ISMS werden diese Hinweise zur Kenntnis genommen. Gesetzlich zwingende Haftungsbestimmungen bleiben vorbehalten.
 
 
 ## 2. Installation und Nutzung
 
 Simple-ISMS wurde als Onepage-HTML Seite entwickelt und nutzt als Datengrundlage .json Dateien im Backend.
-Aufgrund des Aufbaus ist eine Mehrbenutzer Nutzung nicht Möglich. Eine Abwechselnde Nutzung ist aber Möglich.
+Aufgrund des Aufbaus ist eine Mehrbenutzer Nutzung aktuell nicht Möglich. Eine Abwechselnde Nutzung ist aber Möglich.
 
 Die Installation der Applikation ist sehr einfach:
 1. Dateien Downloaden ("isms.html" und Ordner "ISMS-Dateien")
